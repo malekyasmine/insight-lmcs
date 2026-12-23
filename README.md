@@ -2,99 +2,101 @@
 
 # Insight LMCS
 
-**Suivi des productions scientifiques et de l'encadrement des chercheurs du laboratoire LMCS**
+**English** | [Français](README.fr.md)
+
+**Tracking the scientific output and student supervision of the LMCS research laboratory**
 
 ![React](https://img.shields.io/badge/React-16-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-6-CA4245?logo=reactrouter&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 
-<img src="docs/screenshots/accueil.jpg" alt="Page d'accueil d'Insight LMCS" width="850">
+<img src="docs/screenshots/accueil.jpg" alt="Insight LMCS home page" width="850">
 
 </div>
 
-## Sommaire
+## Table of contents
 
-- [À propos](#à-propos)
-- [Fonctionnalités par rôle](#fonctionnalités-par-rôle)
-- [Démonstration](#démonstration)
-- [Technologies](#technologies)
-- [Installation](#installation)
+- [About](#about)
+- [Features by role](#features-by-role)
+- [Demo](#demo)
+- [Tech stack](#tech-stack)
+- [Getting started](#getting-started)
 - [Routes](#routes)
-- [Structure du projet](#structure-du-projet)
-- [Périmètre du dépôt](#périmètre-du-dépôt)
+- [Project structure](#project-structure)
+- [Scope of this repository](#scope-of-this-repository)
 
-## À propos
+## About
 
-**Insight LMCS** est une application web conçue pour le [Laboratoire de Méthodes de Conception de Systèmes (LMCS)](https://lmcs.esi.dz/) de l'[École nationale Supérieure d'Informatique (ESI)](https://www.esi.dz/) d'Alger.
+**Insight LMCS** is a web application designed for the [LMCS laboratory](https://lmcs.esi.dz/) (Laboratoire de Méthodes de Conception de Systèmes) at [ESI](https://www.esi.dz/), the national higher school of computer science in Algiers, Algeria.
 
-Elle centralise les informations du laboratoire (chercheurs, publications, conférences et journaux, encadrements, projets) afin d'en faciliter la collecte, la consultation, la mise à jour et l'analyse.
+It brings the laboratory's information together in one place (researchers, publications, conferences and journals, supervisions, projects) to make it easier to collect, browse, update and analyse.
 
-Ce dépôt contient le **frontend** de l'application.
+This repository contains the **frontend** of the application. The user interface is in French, the working language of the laboratory.
 
-## Fonctionnalités par rôle
+## Features by role
 
-Chaque rôle connecté dispose des accès du visiteur, complétés par les siens.
+Each signed-in role has the visitor's access, plus its own.
 
-| Rôle | Accès |
+| Role | Access |
 | --- | --- |
-| **Visiteur** | Recherche par mot-clé et par filtres, export des résultats en Excel, statistiques du laboratoire |
-| **Chercheur** | Profil et statistiques personnelles, ajout, modification et suppression de ses publications, projets et encadrements |
-| **Assistant** | Tableau de bord, gestion des utilisateurs, des chercheurs et des conférences/journaux, import Excel, lancement d'une mise à jour des données |
-| **Directeur / Admin** | Accès de l'assistant, plus la modification des rôles et des mots de passe des utilisateurs |
+| **Visitor** | Keyword search and filters, Excel export of the results, laboratory statistics |
+| **Researcher** | Profile and personal statistics; add, edit and delete their own publications, projects and supervisions |
+| **Assistant** | Dashboard, management of users, researchers and conferences/journals, Excel import, data update |
+| **Director / Admin** | Same access as the assistant, plus editing user roles and passwords |
 
-## Démonstration
+## Demo
 
-> Les captures proviennent du guide d'utilisation de l'application complète, connectée à ses données. Les photos et coordonnées personnelles ont été masquées.
+> The screenshots come from the user guide of the full application, connected to its data. Photos and personal contact details have been masked.
 
-### Recherche et consultation
+### Search and browse
 
-Cinq catégories sont accessibles depuis une même page : chercheurs, publications, conférences/journaux, encadrements et projets. Chacune a ses propres filtres, et les résultats se téléchargent au format Excel.
+Five categories are available from a single page: researchers, publications, conferences/journals, supervisions and projects. Each one has its own filters, and results can be downloaded as an Excel file.
 
-<img src="docs/screenshots/recherche.png" alt="Page de recherche avec la liste des chercheurs" width="850">
+<img src="docs/screenshots/recherche.png" alt="Search page listing the researchers" width="850">
 
-### Authentification
+### Authentication
 
-La connexion se fait par e-mail et mot de passe. À la première connexion, le compte s'active avec Google et le mot de passe est ensuite envoyé par e-mail.
+Users sign in with their email and password. On first login, the account is activated with Google and the password is then sent by email.
 
-<img src="docs/screenshots/connexion.jpg" alt="Fenêtre de connexion" width="850">
+<img src="docs/screenshots/connexion.jpg" alt="Login window" width="850">
 
-### Espace chercheur
+### Researcher space
 
-Le profil réunit les informations du chercheur, ses compteurs d'activité et les raccourcis d'ajout.
+The profile page gathers the researcher's information, activity counters and shortcuts to add new entries.
 
-<img src="docs/screenshots/profil.png" alt="Profil d'un chercheur" width="850">
+<img src="docs/screenshots/profil.png" alt="Researcher profile" width="850">
 
-| Statistiques personnelles | Suppression avec confirmation |
+| Personal statistics | Delete confirmation |
 | :---: | :---: |
-| <img src="docs/screenshots/statistiques-chercheur.png" alt="Graphiques d'activité du chercheur"> | <img src="docs/screenshots/suppression.png" alt="Confirmation de suppression d'une publication"> |
+| <img src="docs/screenshots/statistiques-chercheur.png" alt="Researcher activity charts"> | <img src="docs/screenshots/suppression.png" alt="Confirmation before deleting a publication"> |
 
-### Tableau de bord
+### Dashboard
 
-L'assistant, le directeur et l'admin y gèrent les utilisateurs et les données du laboratoire.
+This is where the assistant, the director and the admin manage users and laboratory data.
 
-<img src="docs/screenshots/tableau-de-bord.png" alt="Tableau de bord d'administration" width="850">
+<img src="docs/screenshots/tableau-de-bord.png" alt="Administration dashboard" width="850">
 
-| Statistiques du laboratoire | Ajout d'un utilisateur |
+| Laboratory statistics | Adding a user |
 | :---: | :---: |
-| <img src="docs/screenshots/statistiques-labo.png" alt="Graphiques du laboratoire"> | <img src="docs/screenshots/ajout-utilisateur.png" alt="Formulaire d'ajout d'un utilisateur"> |
-| **Import depuis Excel** | **Mise à jour des données** |
-| <img src="docs/screenshots/import-excel.png" alt="Import d'un fichier Excel"> | <img src="docs/screenshots/mise-a-jour.png" alt="Lancement d'une mise à jour"> |
+| <img src="docs/screenshots/statistiques-labo.png" alt="Laboratory charts"> | <img src="docs/screenshots/ajout-utilisateur.png" alt="Form to add a user"> |
+| **Excel import** | **Data update** |
+| <img src="docs/screenshots/import-excel.png" alt="Importing an Excel file"> | <img src="docs/screenshots/mise-a-jour.png" alt="Starting a data update"> |
 
-## Technologies
+## Tech stack
 
-| Outil | Usage |
+| Tool | Purpose |
 | --- | --- |
-| [React 16](https://react.dev/) | Interface en composants fonctionnels et hooks |
-| [Vite 5](https://vitejs.dev/) | Serveur de développement et build |
-| [React Router 6](https://reactrouter.com/) | Navigation entre les pages |
-| [React Icons](https://react-icons.github.io/react-icons/) | Icônes |
-| CSS | Styles écrits à la main, un fichier par composant |
-| ESLint | Analyse statique du code |
+| [React 16](https://react.dev/) | User interface, with function components and hooks |
+| [Vite 5](https://vitejs.dev/) | Development server and build |
+| [React Router 6](https://reactrouter.com/) | Navigation between pages |
+| [React Icons](https://react-icons.github.io/react-icons/) | Icons |
+| CSS | Hand-written styles, organised by component |
+| ESLint | Static code analysis |
 
-## Installation
+## Getting started
 
-**Prérequis :** Node.js 18 ou plus récent, et npm.
+**Requirements:** Node.js 18 or later, and npm.
 
 ```bash
 git clone https://github.com/malekyasmine/insight-lmcs.git
@@ -103,48 +105,48 @@ npm install
 npm run dev
 ```
 
-L'application est ensuite disponible sur <http://localhost:5173>.
+The application is then available at <http://localhost:5173>.
 
-| Commande | Description |
+| Command | Description |
 | --- | --- |
-| `npm run dev` | Lance le serveur de développement |
-| `npm run build` | Génère la version de production dans `dist/` |
-| `npm run preview` | Sert localement la version de production |
-| `npm run lint` | Analyse le code avec ESLint |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the production version into `dist/` |
+| `npm run preview` | Serves the production version locally |
+| `npm run lint` | Analyses the code with ESLint |
 
 ## Routes
 
 | Route | Page |
 | --- | --- |
-| `/` | Accueil |
-| `/Recherche` | Recherche et consultation |
-| `/Recherche/Statistique` | Statistiques |
-| `/Profile/Compte` | Profil du chercheur |
-| `/Profile/MesPublications` | Publications du chercheur |
-| `/Profile/MesProjets` | Projets du chercheur |
-| `/Profile/MesEncadrements` | Encadrements du chercheur |
-| `/Profile/TableauDeBord` | Tableau de bord d'administration |
+| `/` | Home |
+| `/Recherche` | Search and browse |
+| `/Recherche/Statistique` | Statistics |
+| `/Profile/Compte` | Researcher profile |
+| `/Profile/MesPublications` | Researcher's publications |
+| `/Profile/MesProjets` | Researcher's projects |
+| `/Profile/MesEncadrements` | Researcher's supervisions |
+| `/Profile/TableauDeBord` | Administration dashboard |
 
-## Structure du projet
+## Project structure
 
 ```text
 insight-lmcs/
-├── docs/screenshots/     # Captures utilisées dans ce README
-├── public/               # Fichiers statiques
+├── docs/screenshots/     # Screenshots used in the README files
+├── public/               # Static files
 ├── src/
-│   ├── assets/           # Images et logos
-│   ├── compnents/        # Composants réutilisables
-│   │   ├── Filters/      # Filtres de chaque catégorie
-│   │   ├── Formulaires/  # Formulaires d'ajout et de modification
-│   │   ├── Table/        # Tableaux de données
+│   ├── assets/           # Images and logos
+│   ├── compnents/        # Reusable components
+│   │   ├── Filters/      # Filters for each category
+│   │   ├── Formulaires/  # Add and edit forms
+│   │   ├── Table/        # Data tables
 │   │   └── ...
-│   ├── pages/            # Une page par route
-│   ├── App.jsx           # Déclaration des routes
-│   └── main.jsx          # Point d'entrée
+│   ├── pages/            # One page per route
+│   ├── App.jsx           # Route definitions
+│   └── main.jsx          # Entry point
 ├── index.html
 └── vite.config.js
 ```
 
-## Périmètre du dépôt
+## Scope of this repository
 
-Cette version correspond à l'**interface seule** : les pages, la navigation, les filtres et les formulaires sont en place avec des données d'exemple. Le backend, l'authentification réelle, les graphiques et la page d'aide visibles dans le guide n'en font pas partie.
+This version is the **interface only**: pages, navigation, filters and forms are in place with sample data. The backend, real authentication, charts and help page shown in the guide are not included.
