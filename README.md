@@ -105,8 +105,6 @@ npm run dev
 
 L'application est ensuite disponible sur <http://localhost:5173>.
 
-> La commande d'installation récupère toutes les dépendances du projet. Elle nomme `react-router-dom` car ce paquet n'est pas encore déclaré dans `package.json`, et `--legacy-peer-deps` est nécessaire car `framer-motion` 11 attend React 18.
-
 | Commande | Description |
 | --- | --- |
 | `npm run dev` | Lance le serveur de développement |
