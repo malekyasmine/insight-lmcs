@@ -1,0 +1,53 @@
+.btn-download{
+    padding: 8px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+    background-color:rgb(13, 173, 106);
+    border: none;
+    z-index: 5;
+}
+.download-icon{
+    margin-left: 10px;
+}
+.ExcelBtn{
+    position: relative;
+    z-index: 5;
+}
+.listexcel{
+    background-color: rgb(13, 173, 106);
+    color: white;
+    text-align: left;
+    position: absolute;
+    padding-top: 8px;
+    margin-top: -7px;
+    font-size: 14px;
+    border-radius: 5px;
+}
+.listexcel ul{
+    display: grid;
+}
+.listexcel ul li{
+    display: grid;
+    list-style: none;
+    padding: 10px 27.2px;
+    border-radius: 5px;
+    margin: 0;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid rgb(13, 173, 106);
+}
+.listexcel ul li:hover{
+    background-color: rgb(201, 255, 233);
+    color:rgb(13, 173, 106) ;
+}
+.listexcel {
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.4s ease;
+  }
+  
+  .listexcel.show {
+    transform: scaleY(1);
+  }

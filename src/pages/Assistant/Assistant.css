@@ -1,0 +1,72 @@
+
+.assistant{
+    margin-left: 250px;
+    margin-top: 100px;
+    box-shadow: 0 2px 5px rgb(205, 205, 205);
+    border: 1px solid gray;
+    border-radius: 10px;
+    /* display: flex;
+    align-items: center; */
+    width: 800px;
+    background-color: white;
+}
+.mobile-assistant{
+    margin-left: 80px;
+}
+.assistant ul {
+    list-style: none;
+    text-align: left;
+}
+.assistant-info{
+    padding: 20px 20px;
+    text-align: center;
+}
+.assistant-modif {
+   width: 500px;
+}
+.assistant-info .info {
+    border-right: 1px solid #abb0be;
+    width: 500px;
+    padding: 10px;
+}
+.assistant-modif ul li{
+    cursor: pointer;
+    padding: 20px 35px;
+    border-radius: 25px;
+    transition: 0.3s;
+    margin-top: 40px;
+}
+.assistant-modif ul li:hover{
+    background-color: aliceblue;
+}
+.deconnexion{
+    padding: 12px 10px;
+    background-color: #2b64d7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+    width: 100%;
+}
+.deconnexion:hover{
+    background-color: #3270ec;
+}
+.align-btn{
+    display: flex;
+    justify-content: right;
+    margin-right: 30px;
+    margin-top: 20px;
+}
+.Ajouter-photo{
+    overflow: hidden;
+    padding: 5px;
+}
+.assistant .btn-pic{
+    background-color: white;
+    box-shadow: none;
+    border: 1px solid gray;
+    width: 350px;
+    margin-left: 20px;
+}

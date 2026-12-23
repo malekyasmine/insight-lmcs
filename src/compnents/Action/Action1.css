@@ -1,0 +1,39 @@
+.Action p{
+    font-size: 15px;
+    cursor: pointer;
+}
+.Action{
+    text-align: center;
+}
+.Action p:hover{
+    font-weight: bold;
+}
+.Actions ul li{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    padding: 10px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+.Actions ul li:hover{
+    background-color: rgb(235, 235, 235);
+}
+.Action-container{
+    position: relative;
+}
+.Actions{
+    position: absolute;
+    left: -40px;
+    top: 20px;
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgb(94, 94, 94);
+    z-index: 3;
+}
+.Action-icon{
+    margin-right: 8px;
+    color: rgb(56, 56, 56);
+    font-size: 16px;
+}

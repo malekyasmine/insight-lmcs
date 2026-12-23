@@ -1,0 +1,8 @@
+.Encad-container h2{
+    color: rgb(13, 173, 106);
+    margin-left: 200px ;
+    margin-top: 50px;
+    padding: 20px 10px;
+    border-bottom: 2px solid rgb(13, 173, 106);
+    background-color: white;
+}

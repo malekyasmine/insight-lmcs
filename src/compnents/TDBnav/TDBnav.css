@@ -1,0 +1,24 @@
+.btn-mise-a-jour{
+    border: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(221, 231, 255);
+    padding: 28px 20px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: 500;
+    box-shadow: 0 0px 4px rgb(125, 125, 125);
+    width: 250px;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: left;
+}
+.btn-mise-a-jour:hover{
+    background-color:rgb(211, 224, 255) ;
+}
+.add-icon2{
+    float: right;
+    color: rgb(71, 71, 71);
+    font-size: 35px;
+    margin-left: 20px;
+}

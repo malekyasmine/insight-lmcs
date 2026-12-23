@@ -1,0 +1,39 @@
+.Table6{
+    font-size: 14px;
+    margin-left: 100px;
+    padding: 10px;
+}
+.Table6-container table{
+    margin-top: 0;
+}
+.mobile-Table6{
+    margin-left: 200px;
+}
+.mobile-Table6 .table6{
+    width: 74%;
+}
+.Table6 h2{
+    margin-bottom: 10px;
+}
+.table6{
+    background-color: white; 
+    padding: 10px;
+    box-shadow: 0 0 4px rgb(192, 192, 192);
+    width: 76%; height: 350px;
+}
+.table6 th {
+    border: none;
+    border-bottom: 2px solid rgb(158, 203, 255);
+    padding: 10px 15px;
+    text-align: left;
+    color: rgb(16, 66, 123);
+  }
+.table6 td{
+    border: none;
+}
+.user-pic2{
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    border: 1px solid #abb0be;
+}

@@ -1,0 +1,116 @@
+
+.login-form{
+    transition: 0.5s;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;left: 0;
+    background: rgba(71, 71, 71, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    z-index: 12;
+}
+.formulaire{
+    z-index: 12;
+}
+.login-form .formulaire{
+    width: 28rem;
+    background: white;
+    margin: 0 2rem;
+    padding: 1rem 3rem;
+    border-radius: .5rem;
+    box-shadow: 0 .1rem .3rem #24242499;
+    position: relative;
+}
+
+.login-form .formulaire h3{
+    font-size: 2rem;
+    color: #163067;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.login-form .formulaire .box{
+    width: 100%;
+    font-size: 16px;
+    padding: 1rem 0;
+    margin: 1rem 0;
+    border: none;
+    border-bottom: .1rem solid #999;
+    color: #333;
+    text-transform: none;
+}
+
+.login-form .formulaire .box::placeholder{
+    /* text-transform: capitalize; */
+    font-size: 16px;
+}
+
+ .login-form .formulaire .box:focus{
+    outline: none;
+    border-bottom: .1rem solid #444;
+} 
+
+.logo_google{
+    position: absolute;
+    left: 23%;
+    bottom: 9%;
+}
+.center{
+    text-align: center;
+}
+.btn-se-connecter{
+    width:85%;
+    border-style: none;
+    padding: 14px 40px;
+    background-color: #163067;
+    color: aliceblue;
+     border-radius: 20px;
+     margin-top: 10px;
+     margin-bottom: 5px;
+     transition:0.3s;
+     cursor: pointer;
+}
+
+.btn-google{
+    padding: 14px 40px;
+    width: 85%;
+    color: #242424 ;
+    border: 0.1px;
+    border-style: solid;
+    border-color: #cecece;
+     border-radius: 20px; 
+     margin-bottom: 20px;
+     transition:0.3s;
+     background: transparent;
+     cursor: pointer;
+}
+
+.btn-google:hover{
+    
+    border-color: #5577a4;
+    background: rgb(223, 242, 255);
+}
+
+.btn-se-connecter:hover{
+    background-color: #3b4c6d;
+}
+
+.close-icon{
+      position: absolute;
+      top: 1rem; right: 1rem;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: #999;
+}
+
+.close-icon:hover{
+    color: #444;
+}
+
+.login-form p{
+    margin-top: 50px;
+    color: #3b4c6d;
+}
+

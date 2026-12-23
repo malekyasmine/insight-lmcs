@@ -1,0 +1,32 @@
+.a4{
+    border-left: .4rem solid rgb(255, 0, 157);
+}
+.cher{
+    color: rgb(255, 0, 157);
+    font-size: 28px;
+}
+.icone-padding4{
+    padding: 15px 15px;
+    background-color:rgb(255, 230, 243);
+    border-radius: 50px;
+    text-align: center;
+    margin-right: 20px;
+    position: relative;
+}
+.Activite2{
+    display: inline-block;
+    padding: 25px 20px;
+    margin-left: 20px;
+    background-color: white;
+    border-radius: 10px;
+    align-items: center;
+    width: 375px;
+    transition: 0.3s;
+    box-shadow: 0 0 5px rgb(206, 206, 206);
+}
+.Activite2 h2{
+    margin-bottom: 10px;
+}
+.Activite2:hover{
+    box-shadow: 0 0 8px rgb(115, 121, 123);
+}

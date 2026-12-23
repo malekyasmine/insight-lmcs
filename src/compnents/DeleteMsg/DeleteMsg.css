@@ -1,0 +1,56 @@
+.DeleteMsg{
+    transition: 0.5s;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    top: 0;left: 0;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.DeleteMsg p{
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+}
+.Delete-box{
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 5px rgb(61, 61, 61);
+    border-radius: 10px;
+    padding: 80px 100px;
+}
+.DeleteMsg-btn{
+    position: absolute;
+    bottom: 37%;
+    right: 32%;
+}
+.Delete-btn{
+    padding: 5px 8px;
+    margin-left: 5px;
+    background-color: white;
+    border-radius: 3px;
+    border: 1px solid rgb(0, 0, 0);
+    cursor: pointer;
+}
+.Annuler-btn{
+    padding: 5px 8px;
+    margin-left: 5px;
+    background: #2b64d7;
+    border-radius: 3px;
+    border: 1px solid #2b64d7;
+    cursor: pointer;
+    color: white;
+}
+.close{
+    position: absolute;
+    top: 43%;
+    font-size: 20px;
+    color: rgb(53, 53, 53);
+    right: 35%;
+    cursor: pointer;
+}
+.close:hover{
+    color: rgb(107, 107, 107);
+}

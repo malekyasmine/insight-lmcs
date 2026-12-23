@@ -1,0 +1,63 @@
+.UserNav-container{
+    padding: 3px 10px;
+    background-color: #f4f4f4;
+}
+.usernavbar{
+    background-color: white;
+    box-shadow: 0 0 5px rgb(180, 180, 180);
+    border-radius: 14px;
+    overflow-y: auto;
+}
+.UserNav-container h3{
+    text-align: center;
+    font-size: 16px;
+    padding-top: 10px;
+    padding-bottom: 5px ;
+    color: black;
+}
+ .mobile-Usernav{
+    width: 150px;
+}
+.back{
+    background-color: #f4f4f4;
+    margin-top: 50px;
+}
+.usernavbar ul li{
+    list-style: none;
+    color: rgb(31, 31, 31);
+    cursor: pointer; 
+    padding: 13px 20px;
+    border-radius: 14px;
+    transition: 0.2s;
+    font-size: 14px;
+}
+.usernavbar ul li:hover{
+    background-color: rgb(221, 231, 255);
+}
+.add-icon{
+    float: right;
+    color: rgb(71, 71, 71);
+    font-size: 20px;
+}
+.upload-btn-wrapper {
+    margin-top: 5px;
+    position: relative;
+    display: inline-block;
+  }
+  .btn-pic {
+    border: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(221, 231, 255);
+    padding: 25px 20px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0 0px 4px rgb(125, 125, 125);
+  }
+  .upload-btn-wrapper input[type=file] {
+    font-size: 50px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+  }

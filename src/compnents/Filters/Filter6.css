@@ -1,0 +1,34 @@
+.filters6{
+    position: relative;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 10px #dedede;
+    border-top:none ;
+    margin-top: 55px;
+   text-align: center; 
+   padding: 40px 0px;
+   padding-top: 0 ;
+   width: 88%;
+   /* float: right; */
+   margin-left: 120px;
+}
+.mobile-filter6{
+    margin-left: 100px;
+}
+.filters6 h2{
+    color: #163067;
+    padding: 40px 0;
+    text-align: center;
+}
+.btn-result{
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+    background-color:#14214d;
+    border: none;
+}
+.btn-result:hover{
+    background-color:#213576;
+}

@@ -1,0 +1,33 @@
+.filterscroler{
+    position: relative;
+}
+.scroler{
+    box-shadow: 0 0 5px rgb(86, 86, 86) ;
+    z-index: 10;
+    background-color: white;
+    border-radius: 8px;
+    position: absolute;
+    width: 100%;
+}
+.searchscroler{
+    width: 500px;
+    left: 22.5%;
+    top: 90%;
+    background-color: aliceblue;
+    text-align: left;
+}
+.mobilepos{
+    left: 18%;
+}
+.scroler ul li{
+    padding: 5px;
+    list-style: none;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 14px;
+    border-radius: 8px;
+    display: grid;
+}
+.scroler ul li:hover{
+    background-color: rgb(230, 244, 255);
+}

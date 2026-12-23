@@ -1,0 +1,92 @@
+nav{
+    width: 100%;
+    color: white;
+    padding: 6px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 10;
+    transition: 0.3s;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 5px 20px;
+    font-size: 14px;
+}
+
+.container{
+    padding-left: 3% ;
+    padding-right: 3%;
+}
+
+.dark-nav{
+    background-color: #0E1735 ;
+}
+
+.item{
+    align-content: baseline;
+    display:flex;
+}
+
+.user-icon{
+    font-size: 40px;
+    color: #dbdbdb;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.user-icon:hover{
+    color: #dbedff;
+}
+.menu-icon:hover{
+    color: #dbedff;
+}
+.menu-icon{
+    display: none;
+    color: #dbdbdb;
+}
+
+@media (max-width : 2840px){
+    nav{
+        padding: 8px 0;
+    }
+    nav ul{
+        position: fixed;
+        top: 0; left: 0 ;
+        bottom: 0;
+        background: #0E1735;
+        z-index: -1;
+        width: 200px;
+        padding-top: 70px ;
+        transition: 0.5s;
+    }
+    nav ul li{
+        padding: 10px;
+        border-bottom: 1px solid #0e2a46;
+        width: 75%;
+        cursor: pointer;
+    }
+    nav ul li:hover{
+        border-bottom: 1px solid #153c62;
+    }
+    .menu-icon{
+        display:block;
+        cursor: pointer;
+        font-size: 40px;
+        transition: 0.3s;
+    }
+    .user-icon{
+        font-size: 40px;
+    }
+    .menu-icon:hover{
+        color:#c1dfff ;
+    }
+
+    .hide-menu{
+        left: -200px;
+    }
+}

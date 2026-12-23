@@ -1,0 +1,63 @@
+.footer{
+    background-color: #0E1735;
+    color: white;
+    margin-top: 25px;
+    padding-top: 180px;
+    padding-bottom: 10px;
+    align-items: center;
+    justify-content: center;
+    z-index: 0;
+}
+
+.lien a{
+    margin-right: 50px;
+    margin-left: 60px;
+    font-size: 14px;
+}
+.footer h2{
+    margin-bottom: 40px;
+}
+
+.lien{
+    color: #D6EBFF;
+    border-top: 1px solid #D6EBFF;
+}
+
+.footer{
+    text-align: center;
+}
+.logo_ESI{
+    margin-right: 60px;
+    margin-bottom: 40px;
+}
+/* .footer::after{
+    content: '';
+    position:absolute;
+    bottom: 190%; right: 85%;
+    border-top: 60vh solid #D6EBFF;
+    border-radius: 50%;
+    width: 30%;
+    z-index: -1000;
+} */
+
+.footer::before{
+    content: '';
+    position:absolute;
+    bottom: -160%; left: 50%;
+    transform: translateX(-50%);
+    border-top: 70vh solid #fff;
+    width: 120%;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+
+/* .footer::before{
+    content: '';
+    position:absolute;
+    bottom: 10%; left: 95%;
+    border-top: 45vh solid #D6EBFF;
+    border-radius: 50%;
+    width: 25%;
+    z-index: -1000;
+} */

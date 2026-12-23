@@ -1,0 +1,86 @@
+.Searchbar{
+    position: relative;
+    margin-left: 230px; 
+    margin-right: 30px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: 0 6px 10px #dedede;
+    padding: 20px 157px;
+    margin-top: 50px;
+   text-align: center;
+   justify-content: center;
+   padding-bottom: 50px;
+}
+.Searchbar ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 5px 10px;
+    cursor: pointer;
+}
+.cat{
+    color: #0E1735;
+    padding: 10px;
+    font-size: 14px;
+    border-bottom: 2px solid #ffffff;
+    transition: 0.3s;
+}
+.souligner{
+    border-bottom: 2px solid #14214d;
+}
+.cat:hover{
+    border-bottom: 2px solid #3252ba;
+}
+.search{
+    justify-content: space-between;
+}
+.search-box{
+    padding: 13px 25px;
+    width: 500px;
+    font-size: 15px;
+    margin: 20px;
+    border: none;
+    background-color: #eee;
+    border-radius: 10px;
+}
+.search-box:focus{
+    border: none;
+    background-color: #dff0ff;
+}
+.btn-filter{
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+    background-color:#14214d;
+    border: none;
+    position: absolute;
+    right: 4%;
+    top: 75%;
+    z-index: 5;
+}
+.btn-filter:hover{
+    background-color:#213576;
+}
+.btn-excel{
+    position: absolute;
+    right: 11%;
+    top: 75%;
+}
+.search-icon{
+    position: relative;
+    margin-top: -15px;
+    margin-left: -65px;
+    color: #333;
+    cursor: pointer;
+}
+.hide-icon{
+    display: none;
+}
+.hide-filters{
+    position: absolute;
+    top: -1000px;
+}
+.marg{
+    margin-left: -110px;
+}

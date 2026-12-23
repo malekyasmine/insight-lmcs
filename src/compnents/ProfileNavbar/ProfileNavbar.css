@@ -1,0 +1,31 @@
+.ProfileNav{
+    border-bottom: 1px solid #ffffff;
+}
+.ProfileNav ul{
+    display: inline;
+    margin-left: 100px;
+    position: fixed;
+    z-index: 10;
+}
+.ProfileNav ul li{
+    display: inline-block;
+    list-style: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: #484d5a;
+    margin-top: 10px;
+    padding: 11px 15px;
+    cursor: pointer;
+    transition: 0.3s;   
+}
+.ProfileNav ul li:hover{
+     color: black;
+}
+.mobile-profilenavbar{
+    margin-left: 130px;
+}
+/* .ProfileNav{
+    margin-top: 50px; 
+    background-color: rgb(244, 244, 244);
+} */
+

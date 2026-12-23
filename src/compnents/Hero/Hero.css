@@ -1,0 +1,69 @@
+
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(8,0,58,0.7),rgba(0, 14, 58, 0.7)) , url('../../assets/Hero.jpg');
+    background-size: cover; /* Ajuste l'image de fond pour couvrir l'intégralité de l'élément parent */
+    background-repeat: no-repeat; /* Empêche la répétition de l'image */
+    background-position: center; /* Centre l'image de fond */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 0;
+}
+
+.hero::before{
+    content: '';
+    position:absolute;
+    bottom: -53%; left: 50%;
+    transform: translateX(-50%);
+    border-top: 70vh solid #fff;
+    width: 120%;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.hero-text{
+    margin-top: 0px;
+    text-align: center;
+    max-width: 800px;
+}
+
+.hero-text h1{
+    font-size: 29px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.hero-text img{
+    width: 250px;
+}
+
+.btn-explore{
+    font-size: 18px;
+    border-radius: 8px;
+    border: 0.1px;
+      border-style:solid;
+      color: rgb(26, 27, 101);
+      background: azure;
+      border-color: rgb(255, 255, 255);
+      transition:0.3s;
+}
+.btn-explore:hover{
+    background: #c1dfff;
+    box-shadow: 0rem .1rem .3rem #4230ff;
+}
+.icon{
+    margin-left: 10px;
+}
+
+@media (max-width:670px){
+    .hero-text img{
+         width: 230px;
+    }
+    .hero-text h1{
+        font-size: 35px;
+    }
+}

@@ -1,0 +1,12 @@
+.graphe{
+    margin-left: 120px;
+    margin-top: 50px;
+    margin-right: 25px;
+    border: 1.5px solid rgb(196, 196, 196) ;
+    border-radius: 20px;
+    height: 500px;
+}
+.mobile-graphe{
+    margin-left: 220px;
+    margin-right: 10px;
+}
