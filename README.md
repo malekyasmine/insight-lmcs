@@ -150,7 +150,3 @@ insight-lmcs/
 ## Périmètre du dépôt
 
 Cette version correspond à l'**interface seule** : les pages, la navigation, les filtres et les formulaires sont en place avec des données d'exemple. Le backend, l'authentification réelle, les graphiques et la page d'aide visibles dans le guide n'en font pas partie.
-
-## Crédits
-
-Frontend développé par [@malekyasmine](https://github.com/malekyasmine) dans le cadre d'un projet pour le laboratoire LMCS de l'ESI.
