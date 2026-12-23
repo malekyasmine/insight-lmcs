@@ -99,7 +99,7 @@ L'assistant, le directeur et l'admin y gèrent les utilisateurs et les données 
 ```bash
 git clone https://github.com/malekyasmine/insight-lmcs.git
 cd insight-lmcs
-npm install react-router-dom@6 --legacy-peer-deps
+npm install
 npm run dev
 ```
 

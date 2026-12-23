@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import {motion} from "framer-motion";
 import Navbar1 from "../../compnents/Navbar1/Navbar1";
 import ProfileNavbar from "../../compnents/ProfileNavbar/ProfileNavbar";
 import Activite from "../../compnents/Activite/Activite";
